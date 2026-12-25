@@ -1,0 +1,15 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Build
+bin/
+obj/
+.vs/
+*.user
+
+# Lokale Dateien (nicht teilen)
+TESTBERICHT.md
+Session Claude.txt
+*.log
+GameDir.local.props
+
+# Release-Ausgabe
+dist/
